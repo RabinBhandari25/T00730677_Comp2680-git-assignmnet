@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+  
+</head>
+
+<body>
+
+    <form action="/submit" method="post" enctype="application/x-www-form-urlencoded">
+
+        <h1>User Information Form</h1>
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <div class="regular">
+                <p>First Name:</p>
+                <input type="text" name="first_name" maxlength="30" required>
+            </div>
+
+            <div class="regular">
+                <p>Last Name:</p>
+                <input type="text" name="last_name" required>
+            </div>
+
+            <div class="regular">
+                <p>Email:</p>
+                <input type="email" name="email">
+            </div>
+
+            <div class="regular">
+                <p>Password:</p>
+                <input type="password" name="password" required>
+            </div>
+
+            <div class="regular">
+                <p>Date of Birth:</p>
+                <input type="date" name="dob">
+            </div>
+
+            <div class="extra_space_60">
+                <p>Gender:</p>
+                <input type="radio" name="gender" id="male">
+                <label for="male"> male</label>
+                <input type="radio" name="gender" id="female">
+                <label for="female">female</label>
+                <input type="radio" name="gender" id="other">
+                <label for="other">other</label>
+            </div>
+
+
+        </fieldset> <br>
+        <fieldset>
+            <legend>Preferences</legend>
+
+            <div class="all">
+                <p>Country</p>
+                <select name="country" id="country">
+                    <option value="Nepal">Nepal</option>
+                    <option value="USA">USA</option>
+                    <option value="Canada">Canda</option>
+                    <option value="India">India</option>
+                    <option value="Korea">Korea</option>
+                </select>
+            </div>
+
+            <div class="all">
+                <p>Favourite Browser:</p>
+                <select name="browser" id="browser">
+                    <option value="chrome">Google Chrome</option>
+                    <option value="firefox">Firefox</option>
+                    <option value="edge">Edge</option>
+                    <option value="safari">Safari</option>
+                    <option value="opera">Opera</option>
+                </select>
+            </div>
+
+            <div class="regular_40">
+                <p>Qunatity:</p>
+                <input type="number" name="quantity" id="quantity" min="1" max="10" >
+            </div>
+            <div class="extra_space_60">
+                <p>Interest:</p>
+                <input type="checkbox" name="interest1" id="interest1">
+                <label for="interest">Chess</label>
+                <input type="checkbox" name="interest2" id="interest2">
+                <label for="interest">baseball</label>
+                <input type="checkbox" name="interest3" id="interest3">
+                <label for="interest">Farming</label>
+
+            </div>
+
+            <div class="regular_40">
+                <p>Postal Code:</p>
+                <input type="" pattern="^\d{5}$" name="postalCode" id="postalCode">
+            </div>
+
+            
+
+            <div class="extra_space_60">
+                <p>Satisfaction level:</p>
+                <input type="range" name="satisfraction" id="satisfraction" min="1" max="10" value="5" oninput="showValue(this.value)"> 
+                <p id="only_for_display"></p>
+            </div>
+
+            <div class="regular">
+                <p>Comments:</p>
+                <textarea name="comment" id="comment" rows="5" cols="40"></textarea>
+            </div>
+        </fieldset>
+        <div id="all_btn">
+            <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+            <button onclick="createAlert()">Alert</button>
+        </div>
+    </form>
+
+    <script>
+        function showValue(value){
+            document.getElementById("only_for_display").textContent = value
+        }
+        function createAlert(){
+            alert("  o(<>---<>)o  ")    
+        }
+    </script>
+
+</body>
+
+</html>
